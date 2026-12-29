@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BullseyePM — Bugs and feature requests, right on target</title>
   <meta name="description" content="BullseyePM is a Mac app for running a software project: report bugs, collect feature requests, move them across a board and see progress at a glance.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#E23B2E">
@@ -32,8 +31,6 @@
   </header>
 
   <main id="top">
-
-    <!-- Hero -->
     <section class="hero">
       <div class="wrap hero-text">
         <a class="pill" href="#claude"><span class="pill-new">New</span> Claude can now file bugs for you</a>
@@ -59,8 +56,6 @@
         </figure>
       </div>
     </section>
-
-    <!-- Feature grid -->
     <section class="section" id="features">
       <div class="wrap">
         <div class="section-head">
@@ -68,7 +63,6 @@
           <h2>Everything a small team needs to ship</h2>
           <p>No setup, no server to run and nothing to learn. Open it and start tracking.</p>
         </div>
-
         <div class="grid">
           <article class="card">
             <div class="icon icon-bug"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="5"/><path d="M9 7.5a3 3 0 0 1 6 0M3.5 12H7m10 0h3.5M4.5 7.5 7.5 9m12-1.5L16.5 9M4.5 17.5l3-1.5m12 1.5-3-1.5M12 11v8"/></svg></div>
@@ -125,8 +119,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Showcase rows -->
     <section class="section section-tint">
       <div class="wrap showcase">
         <div class="row">
@@ -144,7 +136,6 @@
           <figure class="shot"><img src="images/detail.png" width="1400" height="912" loading="lazy"
             alt="A bug's details panel next to the board, with status, priority, assignee, labels and two screenshots"></figure>
         </div>
-
         <div class="row row-flip">
           <div class="row-text">
             <p class="eyebrow">Reporting</p>
@@ -155,7 +146,6 @@
           <figure class="shot"><img src="images/newbug.png" width="1400" height="912" loading="lazy"
             alt="The Report a bug form with title, what happened, steps to reproduce, environment and screenshots"></figure>
         </div>
-
         <div class="row">
           <div class="row-text">
             <p class="eyebrow">Overview</p>
@@ -166,7 +156,6 @@
           <figure class="shot"><img src="images/overview.png" width="1400" height="912" loading="lazy"
             alt="The overview screen with counts, a chart of open work by priority, a status ring and milestone progress"></figure>
         </div>
-
         <div class="row row-flip">
           <div class="row-text">
             <p class="eyebrow">Made for the Mac</p>
@@ -179,8 +168,6 @@
         </div>
       </div>
     </section>
-
-    <!-- Claude -->
     <section class="section" id="claude">
       <div class="wrap claude">
         <div class="claude-text">
@@ -202,7 +189,6 @@
           alt="BullseyePM's Connect Claude window with three steps and buttons to copy the commands"></figure>
       </div>
     </section>
-
     <!-- Privacy -->
     <section class="section section-tint" id="privacy">
       <div class="wrap">
@@ -229,7 +215,6 @@
         </div>
       </div>
     </section>
-
     <!-- Get it -->
     <section class="section" id="download">
       <div class="wrap">
@@ -263,7 +248,7 @@
         <a href="#features">Features</a>
         <a href="#claude">Claude</a>
         <a href="https://apps.apple.com/us/app/bullseyepm/id6842574230?mt=12">App Store</a>
-        <a href="mailto:jandals@kiwidreamer.com">Contact</a>
+        <a href="mailto:jandals@kiwidreamer.com">Support</a>
       </nav>
       <p class="copyright">© 2026 Kiwi Dreamer Consulting LLC. BullseyePM is a name belonging to Kiwi Dreamer
         Consulting LLC. Mac and macOS are trademarks of Apple Inc. Claude is a trademark of Anthropic.</p>
